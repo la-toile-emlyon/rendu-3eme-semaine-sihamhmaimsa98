@@ -11,20 +11,28 @@
 }
 body{
     font-family: Helvetica; 
-    font-size: 19px;
-    color: #3B0B08;
-    background-color: #F9EFD4;
+    font-size: 18px;
+    color: var(--text);
+    background-color: var(--secondary);
+}
+.display{
+    display: flex;
+    flex-direction: column;
 }
 .header{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    border-bottom: var(--primary) 2px solid;
 }
 .a-header{
     font-size: 16px;
-    color: #3B0B08;
-    margin-left: 20px;
-    padding: 10px 50px 10px 0;
+    color: var(--text);
+    margin-right: 10px;
+    padding: 10px 20px 10px 0;
+}
+nav{
+    margin-right: 10px;
 }
 .image-header{
     height: 60px;
@@ -32,11 +40,13 @@ body{
     padding: 10px 0 10px 60px;
 }
 .titre{
-    color: #B61F16;
+    color: var(--primary);
     font-family: "Boldonse";
+    text-align: center;
 }
 .h1-hero{
     font-size: 60px;
+    text-align: start;
 }
 h1 span{
     font-size: 120px;
@@ -47,13 +57,11 @@ h1 span{
 }
 .image-hero{
     width: 500px;
-    max-height: 550px;
+    max-height: 585px;
     border-radius: 0 0 15% 0;
 }
 .div-hero{
     width: 500px;
-    display: flex;
-    flex-direction: column;
     gap: 40px;
     margin: 20px;
 }
@@ -63,16 +71,22 @@ h1 span{
 .button1{
     border-radius: 10px;
     padding: 13px 25px;
-    margin-right: 20px;
+    margin-right: 10px;
     font-size: 16px;
 }
 .button{
-    border: #B61F16 1px solid;
-    color: #B61F16;
+    border: var(--text) 1px solid;
+    color: var(--text);
+}
+.button:hover{
+    background-color: #EE6C68;
 }
 .color{
-    background-color: #B61F16;
-    color: #F9EFD4;
+    background-color: var(--primary);
+    color: var(--secondary);
+}
+.color:hover{
+    background-color: #EE6C68;
 }
 .container{
     width: 800px;
@@ -80,17 +94,16 @@ h1 span{
     padding: 80px 0;
 }
 .section1{
-    background-color: #B61F16;
+    background-color: var(--primary);
+    border-radius: 0 0 40px 40px;
 }
 .div1{
-    display: flex;
-    flex-direction: column;
     align-items: center;
     gap: 30px;
 }
 .h2{
     font-size: 40px;
-    color: #F9EFD4;
+    color: var(--secondary);
 }
 .p-section1{
     line-height: 30px;
@@ -99,33 +112,124 @@ h1 span{
 }
 .h3{
     font-size: 20px;
-    color: #F9EFD4;
+    color: var(--secondary);
+    letter-spacing: .04em;
+    text-align: start;
 }
-.image-section2{
+.image-section{
     width: 250px;
     height: 250px;
     border-radius: 10px;
 }
 .div-section2{
-    display: flex;
-    flex-direction: row;
     width: 900px;
     margin: auto;
     padding: 80px 0;
-    gap: 30px;
+    gap: 40px;
+}
+.h2-1{
+    font-size: 40px;
+}
+.div1-section{
+    display: flex;
+    gap: 15px;
 }
 article{
-    background-color: #B61F16;
+    background-color: var(--primary);
     padding: 20px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
     border-radius: 10px;
+    width: 270px;
+    gap: 15px;
+    box-shadow: 5px 10px var(--text);
+}
+.p-section{
+    color: white;
+}
+.button-section2{
+    background-color: var(--secondary);
+    padding: 7px 14px;
+    border-radius: 10px;
+    color: var(--text);
+    width: fit-content;
+    font-size: 12px;
+    margin-top: auto;
+}
+.button-section2:hover{
+    background-color: #EE6C68 ;
+}
+.card{
+    background-color: var(--secondary);
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    width: 700px;
+    padding: 30px;
+}
+.h3-1{
+    color: var(--primary);
+    span{
+        font-size: 16px;
+    }
+}
+.div-section3{
+    gap: 30px;
+}
+.div1-section3{
+    justify-content: center;
+    align-items: start;
+    gap: 20px;
+}
+.p-commentaire{
+    font-size: 10px;
+    color: var(--secondary);
+    margin-top: auto;
+}
+.commentaire{
+    font-size: 12px; 
+    font-style: italic;
+    text-align: end;
+}
+.card-avis{
+    padding: 30px;
+}
+footer{
+    background-color: var(--text);
+    color: white;
+}
+.h-contact{
+    color: #EE6C68;
+    font-size: 35px;
+    text-align: start;
+}
+.icon{
+    height: 35px;
+    width: 35px;
+    padding-right: 15px;
+}
+.div-footer{
+    padding: 90px 60px 90px 60px;
+    gap: 25px;
+    margin: auto;
+}
+.footer{
+    display: flex;
+}
+.formulaire{
+    gap: 20px;
+    font-size: 13px;
+}
+.div-formulaire{
     width: 400px;
 }
-.section2{
-    background-color: #F9EFD4;
+input{
+    padding: 5px;
+    border-radius: 5px;
 }
-.p-section2{
+.color1{
+    background-color: #EE6C68;
     color: white;
+    width: fit-content;
+}
+.color1:hover{
+    background-color: var(--primary);
 }
