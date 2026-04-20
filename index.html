@@ -18,7 +18,9 @@
 
 <body>
     <header>
+        <!-- Correction : pourquoi il y a une section dans le header qui s'appelle header ? -->
         <section class="header">
+            <!-- Correction : pourquoi tu mets une div autour de ton image ? -->
             <div>
                 <img class="image-header"
                     src="assets/architecte-interieur/Screenshot_20260415_010027_Samsung Internet.jpg"
@@ -26,6 +28,7 @@
             </div>
             <div>
                 <nav>
+                    <!-- Correction : donne un vrai nom à tes id d'ancre : "presentation" -->
                     <a class="a-header" href="#a1">QUI SOMMES NOUS?</a>
                     <a class="a-header" href="#a2">NOS PRESTATIONS</a>
                     <a class="a-header" href="#a3">NOS PROJETS</a>
@@ -41,11 +44,15 @@
                 <h1 class="h1-hero titre"><span>Sissi</span> Design</h1>
                 <p class="p-hero">ARCHITECTURE D'INTERIEURE A LYON</p>
                 <div>
+                    <!-- Correction : On comprend pas à quoi elles servent tes classes quand on lit le nom.
+                    Est ce que c'est une classe pour faire un cta-principal ou pas ? -->
                     <a class="button1 color" href="">HIRE ME</a>
                     <a class="button1 button" href="">DETAILS</a>
                 </div>
             </div>
         </section>
+        <!-- Correction : on comprend pas ce que contient section1 quand tu l'appelles comme ça.
+        On pourrait l'appeler section-presentation plutôt. -->
         <section class="section1" id="a1">
             <div class="container div1 display">
                 <h2 class="h2 titre">Qui sommes nous?</h2>
@@ -108,6 +115,7 @@
                 </div>
             </div>
         </section>
+
         <section class="section1" id="a3">
             <div class="container div-section3 display">
                 <h2 class="h2 titre">Nos projets</h2>
@@ -164,6 +172,7 @@
             </div>
         </section>
 
+        <!-- Correction : en nommant bien tes classes normalement tu n'as pas besoin d'ajouter des commentaires pour t'y retrouver. -->
         <!-- Section temoignages -->
         <section>
             <div class="container div-section2 display">
@@ -196,6 +205,7 @@
         </section>
 
         <!--verifier les class (inutiles) et organiser css-->
+        <!-- Correction : ^^ C'EST UN IMMENSE OUI MADAME <3 <3 <3 -->
 
     </main>
     <footer>
@@ -271,6 +281,8 @@
             <div class="div-footer">
                 <form action="">
                     <div class="formulaire display">
+                        <!-- Correction : Dans l'attribut for sur label, tu peux mettre l'id de l'input associé. 
+                        Si tu n'as pas mis d'id, ne met pas de for. -->
                         <div class="div-formulaire display">
                             <label for="">Full Name</label>
                             <input type="text" name="username" placeholder="Full Name">

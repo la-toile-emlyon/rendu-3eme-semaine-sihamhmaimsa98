@@ -34,6 +34,9 @@ body{
 nav{
     margin-right: 10px;
 }
+
+/* Correction : on preférera ajuster avec le parent plutôt que le padding de l'enfant.
+Donc place plutôt un padding correct sur header plutôt que sur image-header */
 .image-header{
     height: 60px;
     width: 60px;
@@ -55,6 +58,8 @@ h1 span{
     display: flex;
     justify-content: space-between;
 }
+
+/* Correction : Si tu veux être sûre que ton image est pas écrasée utilise object-fit ou object-position */
 .image-hero{
     width: 500px;
     max-height: 585px;
@@ -233,3 +238,6 @@ input{
 .color1:hover{
     background-color: var(--primary);
 }
+
+/* Correction : Honnêtement j'ai pas grand chose à dire. C'est propre et pro. 
+Plus qu'à gérer la responsivness. */
